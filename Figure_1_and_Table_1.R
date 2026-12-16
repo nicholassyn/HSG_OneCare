@@ -1,5 +1,4 @@
-# Figure 1 and Table 1. Cohort selection, screening eligibility and baseline characteristics
-# Healthier SG, OneCare cohort 
+##### Figure 1 and Table #####
 
 
 library(readr)
@@ -11,9 +10,6 @@ library(tibble)
 library(ggplot2)
 
 
-
-
-# Study settings ----
 STUDY_START_DATE <- as.Date("2023-01-01")
 HSG_START_DATE <- as.Date("2023-07-01")
 
